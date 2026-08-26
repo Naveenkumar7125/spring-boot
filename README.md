@@ -1,1 +1,1 @@
-# spring-boot is hard
+# spring-boot is easy
